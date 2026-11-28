@@ -1,0 +1,49 @@
+.stays{background:var(--ivory)}
+.hotel-grid,.gift-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px;max-width:1050px;margin:40px auto 0;text-align:left}
+.hotel-card,.registry-card{background:var(--paper);border:1px solid var(--line);overflow:hidden}
+.hotel-card>img{display:block;width:100%;height:190px;object-fit:cover}
+.hotel-content,.registry-content{padding:20px}
+.hotel-tag,.gift-category{font-size:8px;letter-spacing:.16em;font-weight:700;color:var(--gold)}
+.hotel-content h3,.registry-content h3{font:600 25px/1.05 var(--serif);color:var(--navy);margin:8px 0}
+.hotel-area{font-size:11px;color:var(--muted);margin:0 0 12px}
+.hotel-note,.registry-content>p{font-size:12px;line-height:1.6;color:#6c7280;min-height:39px;margin:0 0 16px}
+.gifts{background:var(--paper)}
+.registry-card{background:var(--ivory)}
+.registry-image{height:190px;position:relative}
+.registry-image img{height:100%;width:100%;object-fit:cover;display:block}
+.registry-image .gift-badge{position:absolute;top:12px;right:12px;background:var(--paper);margin:0}
+.registry-content h3{margin:7px 0}
+.registry-content>p{margin:0 0 14px}
+.gift-badge{font-size:8px;letter-spacing:.13em;padding:5px 8px;border:1px solid var(--gold);color:#876528}
+.gift-cta{border:0;border-bottom:1px solid var(--gold);padding:0 0 4px;background:transparent;color:var(--navy);font:700 10px var(--sans);letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+.gift-cta span{color:var(--gold);font-size:15px;margin-left:6px}
+.gesture-card{max-width:750px;margin:15px auto 0;padding:25px 29px;background:var(--ivory);border:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:22px;text-align:left}
+.gesture-copy h3{font:600 27px var(--serif);color:var(--navy);margin:4px 0}
+.gesture-copy>p:not(.card-label){font-size:12px;color:#6c7280;margin:0}
+.gesture-copy .gift-badge{display:inline-block;margin-top:9px}
+.planner-link{display:inline-block;font-size:11px;color:var(--navy);border-bottom:1px solid var(--gold);padding-bottom:3px;margin-top:12px}
+.gift-modal{width:min(540px,calc(100% - 28px));max-height:min(90vh,800px);padding:0;border:1px solid var(--gold-light);background:var(--paper);color:var(--ink);box-shadow:0 24px 90px #09101e55}
+.gift-modal::backdrop{background:#0b1426a8;backdrop-filter:blur(3px)}
+.modal-shell{position:relative;padding:42px 34px 30px;text-align:center}
+.modal-close{position:absolute;right:15px;top:10px;border:0;background:none;color:var(--muted);font-size:29px;cursor:pointer}
+.gift-modal h2{font:500 42px/1 var(--serif);color:var(--navy);margin:10px 0}
+.modal-intro{font-size:12px;color:var(--muted);line-height:1.7;margin:14px auto 22px;max-width:400px}
+.account-list{display:grid;gap:11px;text-align:left}
+.account-row{padding:15px 16px;background:var(--ivory);border:1px solid var(--line)}
+.account-row-heading{display:flex;justify-content:space-between;gap:10px;color:var(--navy);font-size:12px}
+.account-row-heading span{color:var(--muted);font-size:10px}
+.account-name{font-size:11px;color:var(--muted);margin:7px 0}
+.account-number-row{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px;font-weight:600;letter-spacing:.04em}
+.copy-account{border:1px solid var(--gold);padding:8px 10px;background:transparent;color:var(--navy);font:700 9px var(--sans);letter-spacing:.06em;text-transform:uppercase;cursor:pointer;white-space:nowrap}
+.copy-account:disabled{opacity:.45;cursor:not-allowed}
+.modal-note{font-size:10px;line-height:1.6;color:var(--muted);margin:17px auto}
+.opay-link{margin-top:4px}
+.copy-status{font-size:11px;color:#527046;min-height:18px;margin:10px 0 0}
+.dark .hotel-card,.dark .registry-card{background:#202a40}
+.dark .hotel-note,.dark .hotel-area,.dark .registry-content>p,.dark .gesture-copy>p:not(.card-label){color:#c2c6cf}
+.dark .gesture-card{background:#202a40}
+.dark .planner-link,.dark .gift-cta{color:#f0d394}
+.dark .account-row{background:#202a40}
+.dark .account-row-heading,.dark .copy-account{color:#f0d394}
+@media(max-width:760px){.hotel-grid,.gift-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hotel-card>img,.registry-image{height:160px}}
+@media(max-width:680px){.hotel-grid,.gift-grid{grid-template-columns:1fr;gap:13px}.hotel-card>img,.registry-image{height:210px}.hotel-content,.registry-content{padding:17px}.gesture-card{padding:21px;align-items:stretch;flex-direction:column}.gesture-card .button{width:100%}.modal-shell{padding:39px 18px 22px}.account-row{padding:13px}.account-number-row{font-size:12px}}
